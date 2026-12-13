@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saurav Kumar | AI &amp; ML Student &amp; Web Developer Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Saurav Kumar — B.Tech AI &amp; ML student at Netaji Subhash Engineering College, Kolkata. Exploring Full-Stack Web Development, UX/UI Design, Java, and Database Systems."
+  />
+
+  <!-- Google Fonts (Inter as FerrariSans editorial substitute) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="scrollSequenceCanvas" class="scroll-sequence-canvas" aria-hidden="true"></canvas>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Saurav Kumar Home">
+        <span class="brand-mark">SK</span>
+        <span>Saurav Kumar</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#coding" class="nav-link">Coding</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          class="icon-btn"
+          id="themeToggle"
+          type="button"
+          aria-label="Toggle color theme"
+          title="Toggle Light / Dark Theme"
+        >
+          <svg id="themeIconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg id="themeIconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          class="icon-btn mobile-toggle"
+          id="mobileToggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <aside class="hero-card reveal" aria-label="Profile overview card">
+          <div class="profile-avatar-lg">
+            <img src="profile-photo.png" alt="Saurav Kumar" />
+          </div>
+
+          <div class="profile-meta profile-meta-centered">
+            <h2>Saurav Kumar</h2>
+            <p>Netaji Subhash Engineering College, Kolkata</p>
+          </div>
+
+          <div class="profile-stats">
+            <div class="stat-box">
+              <div class="stat-label">Degree</div>
+              <div class="stat-value">B.Tech AI &amp; ML</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-label">Current CGPA</div>
+              <div class="stat-value">7.1 / 10</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-label">Batch</div>
+              <div class="stat-value">2023 – Present</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-label">Location</div>
+              <div class="stat-value">Kolkata, India</div>
+            </div>
+          </div>
+        </aside>
+
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            <span>B.Tech AI &amp; ML @ Netaji Subhash Engineering College</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Saurav Kumar</span>
+          </h1>
+
+          <p class="hero-role">
+            <span id="typedRole">AI &amp; ML Undergraduate · Aspiring Web &amp; UI/UX Developer</span><span class="typing-cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-description">
+            Computer science &amp; AI/ML student in Kolkata building responsive web interfaces,
+            Java &amp; MySQL applications, and user-centered designs—while steadily expanding into
+            Node.js, Express.js, MongoDB, and competitive problem-solving.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            <a href="resume.html" class="btn btn-secondary" title="Open printable resume view">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              <span>View Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com/SauravKr-72" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>SauravKr-72</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/developersaurav9900" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>developersaurav9900</span>
+            </a>
+
+            <a href="mailto:developersaurav9900@gmail.com" class="social-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span>developersaurav9900@gmail.com</span>
+            </a>
+          </div>
+
+          <pre class="code-snippet"><code>{
+  <span class="code-key">"focus"</span>: [<span class="code-str">"Web Development"</span>, <span class="code-str">"UX/UI"</span>, <span class="code-str">"Java &amp; SQL"</span>],
+  <span class="code-key">"learning"</span>: [<span class="code-str">"Node.js"</span>, <span class="code-str">"Express.js"</span>, <span class="code-str">"MongoDB"</span>],
+  <span class="code-key">"projectsBuilt"</span>: <span class="code-num">3</span>,
+  <span class="code-key">"codingProfiles"</span>: [<span class="code-str">"LeetCode"</span>, <span class="code-str">"HackerRank"</span>, <span class="code-str">"CodeChef"</span>]
+}</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Relevant Coursework -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / About Me</span>
+          <h2 class="section-title">Grounded in CS fundamentals, focused on clean execution.</h2>
+          <p class="section-subtitle">
+            Combining core computer science coursework with hands-on projects in Java, databases, frontend engineering, and user-centered design.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-text reveal">
+            <p>
+              I'm <strong>Saurav Kumar</strong>, an undergraduate pursuing a <strong>B.Tech in Artificial Intelligence and Machine Learning</strong> at Netaji Subhash Engineering College in Kolkata, India (originally from Hazaribagh, Jharkhand).
+            </p>
+            <p>
+              I enjoy turning ideas into practical software—whether that means structuring clean Object-Oriented backends with Java and MySQL, crafting responsive quiz and recruitment interfaces with HTML, CSS, JavaScript, and Bootstrap, or designing intuitive user flows and wireframes.
+            </p>
+            <p>
+              Alongside my academics, I actively sharpen my problem-solving skills on LeetCode, HackerRank, and CodeChef while learning Node.js, Express.js, and MongoDB to become a well-rounded full-stack developer.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <strong>Frontend &amp; UX/UI</strong>
+                <span>Responsive layouts, wireframing &amp; user flows</span>
+              </div>
+              <div class="highlight-item">
+                <strong>Core Programming</strong>
+                <span>C, Java, OOP &amp; SQL database connectivity</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <h3 class="section-title" style="font-size: 1.25rem;">Relevant Coursework</h3>
+            <p style="color: var(--text-secondary); font-size: 0.92rem; margin-top: 6px;">
+              Core subjects building my engineering foundation:
+            </p>
+            <ul class="coursework-list">
+              <li class="coursework-item">
+                <span class="coursework-icon">01</span>
+                <span>Data Structures &amp; Algorithms</span>
+              </li>
+              <li class="coursework-item">
+                <span class="coursework-icon">02</span>
+                <span>Object-Oriented Programming</span>
+              </li>
+              <li class="coursework-item">
+                <span class="coursework-icon">03</span>
+                <span>Database Management Systems</span>
+              </li>
+              <li class="coursework-item">
+                <span class="coursework-icon">04</span>
+                <span>Operating Systems</span>
+              </li>
+              <li class="coursework-item">
+                <span class="coursework-icon">05</span>
+                <span>Computer Networks</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Technical Skills</span>
+          <h2 class="section-title">Tools &amp; Technologies</h2>
+          <p class="section-subtitle">
+            Languages, frameworks, design practices, and tools I work with—alongside technologies I'm actively learning.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Languages -->
+          <article class="card skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <h3>Languages</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">C</span>
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">HTML</span>
+              <span class="skill-tag">CSS</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">SQL</span>
+            </div>
+          </article>
+
+          <!-- Frontend -->
+          <article class="card skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <h3>Frontend</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML</span>
+              <span class="skill-tag">CSS</span>
+              <span class="skill-tag">Bootstrap</span>
+              <span class="skill-tag">Responsive Design</span>
+            </div>
+          </article>
+
+          <!-- UX / UI -->
+          <article class="card skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                  <path d="M2 2l7.586 7.586"></path>
+                  <circle cx="11" cy="11" r="2"></circle>
+                </svg>
+              </div>
+              <h3>UX / UI Design</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">User-Centered Design</span>
+              <span class="skill-tag">Wireframing</span>
+              <span class="skill-tag">User Flows <span class="tag-learning">Learning</span></span>
+            </div>
+          </article>
+
+          <!-- Backend -->
+          <article class="card skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                </svg>
+              </div>
+              <h3>Backend</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Node.js <span class="tag-learning">Learning</span></span>
+              <span class="skill-tag">Express.js <span class="tag-learning">Learning</span></span>
+            </div>
+          </article>
+
+          <!-- Databases -->
+          <article class="card skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <h3>Databases</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">MySQL</span>
+              <span class="skill-tag">MongoDB <span class="tag-learning">Learning</span></span>
+            </div>
+          </article>
+
+          <!-- Tools & Platforms -->
+          <article class="card skill-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                </svg>
+              </div>
+              <h3>Tools &amp; Platforms</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">VS Code</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects (Editorial Light Band) -->
+    <section class="section section-light" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Projects</span>
+          <h2 class="section-title">Featured Work</h2>
+          <p class="section-subtitle">
+            Applications and interface designs built using Java, MySQL, Figma, HTML, CSS, JavaScript, and Bootstrap.
+          </p>
+        </div>
+
+        <div class="project-filters reveal" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">All Projects (3)</button>
+          <button type="button" class="filter-btn" data-filter="web">Web &amp; UI/UX</button>
+          <button type="button" class="filter-btn" data-filter="java">Java &amp; Database</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Student Management System -->
+          <article class="card project-card reveal" data-category="java">
+            <div>
+              <div class="project-top">
+                <div class="project-folder" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+                  </svg>
+                </div>
+                <span class="project-status status-completed">Completed</span>
+              </div>
+
+              <h3 class="project-title">Student Management System</h3>
+
+              <ul class="project-points">
+                <li>Developed a system to manage student records using Java and MySQL.</li>
+                <li>Implemented CRUD operations for adding, updating, deleting, and searching student details.</li>
+                <li>Applied Object-Oriented Programming concepts and database connectivity.</li>
+              </ul>
+            </div>
+
+            <div class="project-stack">
+              <span class="stack-chip">Java</span>
+              <span class="stack-chip">MySQL</span>
+              <span class="stack-chip">OOP</span>
+              <span class="stack-chip">CRUD</span>
+            </div>
+          </article>
+
+          <!-- Project 2: JobSync -->
+          <article class="card project-card reveal" data-category="web">
+            <div>
+              <div class="project-top">
+                <div class="project-folder" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                  </svg>
+                </div>
+                <span class="project-status status-progress">In Progress</span>
+              </div>
+
+              <h3 class="project-title">JobSync – Job Search &amp; Recruitment Platform</h3>
+
+              <ul class="project-points">
+                <li>Designing a user-friendly platform for job search and application tracking.</li>
+                <li>Creating user flows, wireframes, and responsive interface designs.</li>
+                <li>Focusing on intuitive navigation and improved user experience.</li>
+              </ul>
+            </div>
+
+            <div class="project-stack">
+              <span class="stack-chip">Figma</span>
+              <span class="stack-chip">HTML</span>
+              <span class="stack-chip">CSS</span>
+              <span class="stack-chip">JavaScript</span>
+              <span class="stack-chip">Bootstrap</span>
+            </div>
+          </article>
+
+          <!-- Project 3: Online Quiz Application -->
+          <article class="card project-card reveal" data-category="web">
+            <div>
+              <div class="project-top">
+                <div class="project-folder" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                    <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                  </svg>
+                </div>
+                <span class="project-status status-completed">Completed</span>
+              </div>
+
+              <h3 class="project-title">Online Quiz Application</h3>
+
+              <ul class="project-points">
+                <li>Built an interactive quiz application with multiple-choice questions and score calculation.</li>
+                <li>Implemented timer functionality and dynamic result generation using JavaScript.</li>
+                <li>Designed responsive UI for smooth user interaction across devices.</li>
+              </ul>
+            </div>
+
+            <div class="project-stack">
+              <span class="stack-chip">HTML</span>
+              <span class="stack-chip">CSS</span>
+              <span class="stack-chip">JavaScript</span>
+              <span class="stack-chip">Responsive UI</span>
+            </div>
+          </article>
+        </div>
+
+        <div style="margin-top: 28px; text-align: center;" class="reveal">
+          <a href="https://github.com/SauravKr-72" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <span>More Repositories on GitHub</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Education</span>
+          <h2 class="section-title">Academic Journey</h2>
+          <p class="section-subtitle">
+            From schooling in Hazaribagh, Jharkhand to engineering studies in Kolkata.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="card timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="edu-header">
+              <div>
+                <h3 class="edu-school">Netaji Subhash Engineering College</h3>
+                <p class="edu-degree">B.Tech in Artificial Intelligence and Machine Learning</p>
+              </div>
+              <div class="edu-meta">
+                <span class="edu-period">2023 – Present</span>
+                <div>Kolkata, India</div>
+              </div>
+            </div>
+            <div class="edu-score">Current CGPA: 7.1 / 10</div>
+          </article>
+
+          <article class="card timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="edu-header">
+              <div>
+                <h3 class="edu-school">DAV Public School</h3>
+                <p class="edu-degree">Class XII (CBSE)</p>
+              </div>
+              <div class="edu-meta">
+                <span class="edu-period">2020 – 2022</span>
+                <div>Hazaribagh, Jharkhand</div>
+              </div>
+            </div>
+            <div class="edu-score">Score: 73.2%</div>
+          </article>
+
+          <article class="card timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="edu-header">
+              <div>
+                <h3 class="edu-school">Vivekananda Central School</h3>
+                <p class="edu-degree">Class X (CBSE)</p>
+              </div>
+              <div class="edu-meta">
+                <span class="edu-period">2018 – 2020</span>
+                <div>Hazaribagh, Jharkhand</div>
+              </div>
+            </div>
+            <div class="edu-score">Score: 82.4%</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coding Profiles -->
+    <section class="section" id="coding">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / Coding Profiles</span>
+          <h2 class="section-title">Competitive Programming &amp; Code</h2>
+          <p class="section-subtitle">
+            Practicing data structures, algorithms, and clean code across online coding platforms.
+          </p>
+        </div>
+
+        <div class="profiles-grid">
+          <article class="card profile-card reveal">
+            <div>
+              <h3 class="profile-platform">LeetCode</h3>
+              <p class="profile-handle">@saurav_verma</p>
+            </div>
+            <div class="profile-actions">
+              <a href="https://leetcode.com/u/saurav_verma/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Visit</a>
+              <button type="button" class="btn btn-secondary btn-sm copy-btn" data-copy="saurav_verma">Copy</button>
+            </div>
+          </article>
+
+          <article class="card profile-card reveal">
+            <div>
+              <h3 class="profile-platform">HackerRank</h3>
+              <p class="profile-handle">@sauravkr9900</p>
+            </div>
+            <div class="profile-actions">
+              <a href="https://www.hackerrank.com/profile/sauravkr9900" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Visit</a>
+              <button type="button" class="btn btn-secondary btn-sm copy-btn" data-copy="sauravkr9900">Copy</button>
+            </div>
+          </article>
+
+          <article class="card profile-card reveal">
+            <div>
+              <h3 class="profile-platform">CodeChef</h3>
+              <p class="profile-handle">@young_story_55</p>
+            </div>
+            <div class="profile-actions">
+              <a href="https://www.codechef.com/users/young_story_55" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Visit</a>
+              <button type="button" class="btn btn-secondary btn-sm copy-btn" data-copy="young_story_55">Copy</button>
+            </div>
+          </article>
+
+          <article class="card profile-card reveal">
+            <div>
+              <h3 class="profile-platform">GitHub</h3>
+              <p class="profile-handle">@SauravKr-72</p>
+            </div>
+            <div class="profile-actions">
+              <a href="https://github.com/SauravKr-72" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Visit</a>
+              <button type="button" class="btn btn-secondary btn-sm copy-btn" data-copy="SauravKr-72">Copy</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 / Contact</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-subtitle">
+            Open to internships, collaborative software projects, and frontend / UI-UX opportunities.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card reveal">
+            <h3 class="section-title" style="font-size: 1.25rem;">Direct Details</h3>
+            <p style="color: var(--text-secondary); font-size: 0.92rem; margin-top: 6px;">
+              Reach out directly via email, phone, or LinkedIn.
+            </p>
+
+            <div class="contact-items">
+              <div class="contact-item">
+                <div class="contact-item-left">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                      <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="contact-label">Email</div>
+                    <a href="mailto:developersaurav9900@gmail.com" class="contact-value">developersaurav9900@gmail.com</a>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm copy-btn" data-copy="developersaurav9900@gmail.com">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-left">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="contact-label">Phone</div>
+                    <a href="tel:+919142306887" class="contact-value">+91 9142306887</a>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm copy-btn" data-copy="+91 9142306887">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-left">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="contact-label">Location</div>
+                    <div class="contact-value">Kolkata, India</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <h3 class="section-title" style="font-size: 1.25rem;">Send a Message</h3>
+            <p style="color: var(--text-secondary); font-size: 0.92rem; margin-top: 6px;">
+              Send a message directly to my inbox — I'll get back to you soon.
+            </p>
+
+            <form class="contact-form" id="contactForm" style="margin-top: 18px;">
+              <input type="text" name="_honey" id="contactHoney" style="display: none;" tabindex="-1" autocomplete="off" aria-hidden="true" />
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="senderName">Your Name</label>
+                  <input type="text" id="senderName" name="name" class="form-control" placeholder="e.g. Ananya Sharma" required />
+                </div>
+                <div class="form-group">
+                  <label for="senderEmail">Your Email</label>
+                  <input type="email" id="senderEmail" name="email" class="form-control" placeholder="you@example.com" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="messageSubject">Subject</label>
+                <input type="text" id="messageSubject" name="subject" class="form-control" placeholder="Internship / Project Collaboration" required />
+              </div>
+
+              <div class="form-group">
+                <label for="messageBody">Message</label>
+                <textarea id="messageBody" name="message" class="form-control" placeholder="Hi Saurav, I'd like to connect regarding..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" id="contactSubmitBtn">
+                <span id="contactSubmitText">Send Message</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+
+              <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Livery Callout Band -->
+  <section class="livery-band" aria-label="Availability callout">
+    <div class="container livery-inner reveal">
+      <div>
+        <span class="livery-eyebrow">Scuderia Engineering Mindset</span>
+        <h2 class="livery-title">Precision code, purposeful interfaces, relentless iteration.</h2>
+      </div>
+      <a href="#contact" class="btn btn-outline-light-on-red">Start a Conversation</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Saurav Kumar. Built with HTML, CSS &amp; JavaScript.</p>
+      <div style="display: flex; gap: 16px;">
+        <a href="https://github.com/SauravKr-72" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/developersaurav9900" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="resume.html">Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
