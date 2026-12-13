@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saurav Kumar — Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #181818;
+      --muted: #666666;
+      --accent: #da291c;
+      --border: #d2d2d2;
+      --bg: #181818;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'FerrariSans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      padding: 32px 16px;
+    }
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      height: 44px;
+      padding: 0 24px;
+      border-radius: 0;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid #ffffff;
+      background: transparent;
+      color: #ffffff;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    .sheet {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 48px;
+      border-radius: 0;
+      border-top: 4px solid var(--accent);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    header {
+      position: relative;
+      text-align: center;
+      padding-bottom: 16px;
+      padding-right: 92px;
+      padding-left: 92px;
+      border-bottom: 1px solid var(--border);
+    }
+    .resume-photo {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 78px;
+      height: 92px;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 0;
+      border: 1px solid var(--border);
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 500;
+      letter-spacing: -0.36px;
+      text-transform: uppercase;
+    }
+    .subhead {
+      color: var(--muted);
+      font-size: 0.96rem;
+      margin-top: 2px;
+    }
+    .contact-row {
+      margin-top: 8px;
+      font-size: 0.88rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px 18px;
+      color: var(--ink);
+    }
+    .contact-row a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .contact-row a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+    section {
+      margin-top: 18px;
+    }
+    h2 {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1.1px;
+      color: var(--accent);
+      border-bottom: 1px solid var(--ink);
+      padding-bottom: 4px;
+      margin-bottom: 10px;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .edu-block + .edu-block,
+    .project-block + .project-block {
+      margin-top: 10px;
+    }
+    .italic {
+      font-style: italic;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+    .meta {
+      text-align: right;
+      font-size: 0.9rem;
+    }
+    ul {
+      margin-left: 18px;
+      margin-top: 4px;
+      font-size: 0.93rem;
+    }
+    li + li {
+      margin-top: 2px;
+    }
+    .skills-list p + p {
+      margin-top: 4px;
+    }
+    .skills-list p {
+      font-size: 0.93rem;
+    }
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .toolbar {
+        display: none;
+      }
+      .sheet {
+        box-shadow: none;
+        padding: 16px 20px;
+        border-radius: 0;
+      }
+    }
+    @media (max-width: 600px) {
+      .sheet { padding: 24px 20px; }
+      header { padding-left: 0; padding-right: 0; }
+      .resume-photo { position: static; display: block; margin: 0 auto 12px; }
+      .meta { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="btn">&larr; Back to Portfolio</a>
+    <button type="button" class="btn btn-primary" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <main class="sheet">
+    <header>
+      <img src="profile-photo.png" alt="Saurav Kumar" class="resume-photo" />
+      <h1>Saurav Kumar</h1>
+      <div class="subhead">Netaji Subhash Engineering College, Kolkata</div>
+      <div class="contact-row">
+        <a href="tel:+919142306887">+91 9142306887</a>
+        <a href="mailto:developersaurav9900@gmail.com">developersaurav9900@gmail.com</a>
+        <a href="https://www.linkedin.com/in/developersaurav9900" target="_blank" rel="noopener noreferrer">LinkedIn: developersaurav9900</a>
+        <a href="https://github.com/SauravKr-72" target="_blank" rel="noopener noreferrer">GitHub: SauravKr-72</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Education</h2>
+      <div class="edu-block">
+        <div class="row">
+          <div>
+            <strong>Netaji Subhash Engineering College</strong>
+            <div class="italic">B.Tech in Artificial Intelligence and Machine Learning</div>
+          </div>
+          <div class="meta">
+            <div>2023 – Present</div>
+            <div class="italic">Kolkata, India</div>
+          </div>
+        </div>
+        <ul>
+          <li>Current CGPA: 7.1 / 10</li>
+        </ul>
+      </div>
+
+      <div class="edu-block">
+        <div class="row">
+          <div>
+            <strong>DAV Public School</strong>
+            <div class="italic">Class XII (CBSE)</div>
+          </div>
+          <div class="meta">
+            <div>2020 – 2022</div>
+            <div class="italic">Hazaribagh, Jharkhand</div>
+          </div>
+        </div>
+        <ul>
+          <li>73.2 percent</li>
+        </ul>
+      </div>
+
+      <div class="edu-block">
+        <div class="row">
+          <div>
+            <strong>Vivekananda Central School</strong>
+            <div class="italic">Class X (CBSE)</div>
+          </div>
+          <div class="meta">
+            <div>2018 – 2020</div>
+            <div class="italic">Hazaribagh, Jharkhand</div>
+          </div>
+        </div>
+        <ul>
+          <li>82.4 percent</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Relevant Coursework</h2>
+      <p style="font-size: 0.93rem;">
+        Data Structures &amp; Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks
+      </p>
+    </section>
+
+    <section class="skills-list">
+      <h2>Technical Skills</h2>
+      <p><strong>Languages:</strong> C, Java, HTML, CSS, JavaScript, SQL</p>
+      <p><strong>Frontend:</strong> HTML, CSS, Bootstrap, Responsive Design</p>
+      <p><strong>UX/UI:</strong> User-Centered Design, Wireframing, User Flows (Learning)</p>
+      <p><strong>Backend:</strong> Node.js, Express.js (Learning)</p>
+      <p><strong>Databases:</strong> MySQL, MongoDB (Learning)</p>
+      <p><strong>Tools &amp; Platforms:</strong> Git, GitHub, VS Code</p>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="project-block">
+        <div><strong>Student Management System</strong> | <span class="italic">Java, MySQL</span></div>
+        <ul>
+          <li>Developed a system to manage student records using Java and MySQL.</li>
+          <li>Implemented CRUD operations for adding, updating, deleting, and searching student details.</li>
+          <li>Applied Object-Oriented Programming concepts and database connectivity.</li>
+        </ul>
+      </div>
+
+      <div class="project-block">
+        <div><strong>JobSync – Job Search &amp; Recruitment Platform</strong> | <span class="italic">Figma, HTML, CSS, JavaScript, Bootstrap (In Progress)</span></div>
+        <ul>
+          <li>Designing a user-friendly platform for job search and application tracking.</li>
+          <li>Creating user flows, wireframes, and responsive interface designs.</li>
+          <li>Focusing on intuitive navigation and improved user experience.</li>
+        </ul>
+      </div>
+
+      <div class="project-block">
+        <div><strong>Online Quiz Application</strong> | <span class="italic">HTML, CSS, JavaScript</span></div>
+        <ul>
+          <li>Built an interactive quiz application with multiple-choice questions and score calculation.</li>
+          <li>Implemented timer functionality and dynamic result generation using JavaScript.</li>
+          <li>Designed responsive UI for smooth user interaction across devices.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Coding Profiles</h2>
+      <ul>
+        <li>LeetCode: <a href="https://leetcode.com/u/saurav_verma/" target="_blank" rel="noopener noreferrer">saurav_verma</a></li>
+        <li>HackerRank: <a href="https://www.hackerrank.com/profile/sauravkr9900" target="_blank" rel="noopener noreferrer">sauravkr9900</a></li>
+        <li>CodeChef: <a href="https://www.codechef.com/users/young_story_55" target="_blank" rel="noopener noreferrer">young_story_55</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
